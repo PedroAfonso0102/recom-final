@@ -1,0 +1,34 @@
+Changelog Técnico - Projeto RECOM Metal Duro
+
+1. Refatoração Front-end e Arquitetura
+- Modificou `src/components/Layout.jsx`: Adicionou hooks `useEffect` para gerenciar nativamente `document.title` e `<meta name="description">` por página (Meta Tags Dinâmicas).
+- Modificou os componentes de página para injetar `title` e `description` via props para o `Layout`:
+  - `src/pages/Home.jsx`
+  - `src/pages/Empresa.jsx`
+  - `src/pages/Contato.jsx`
+  - `src/pages/Produtos.jsx`
+  - `src/pages/Catalogo.jsx`
+  - `src/pages/Promocoes.jsx`
+  - `src/pages/SugestoesUtilizacao.jsx`
+  - `src/pages/Seguranca.jsx`
+  - `src/pages/Torneamento.jsx`
+  - `src/pages/Fresamento.jsx`
+  - `src/pages/Furacao.jsx`
+  - `src/pages/Videos.jsx`
+- Modificou arquivos que estavam com formatação e hierarquia incorretas, substituindo quebras de linha duras (<br/>) por parágrafos para uma melhor estrutura semântica HTML:
+  - `src/pages/Seguranca.jsx`
+  - `src/pages/Produtos.jsx`
+
+2. Lógica Backend e Formulários
+- Criou `public/contato.php`: Script backend nativo PHP que processa as requisições de contato, recebendo JSON, aplicando sanitização rigorosa via `filter_var()` (prevenção contra XSS e SQLi), validando os dados, e disparando os leads via a função `mail()` (SMTP genérico).
+- Modificou `src/components/ContactForm.jsx`: Refatorou o formulário estático para utilizar estados controlados do React. Implementou função assíncrona `fetch` com rota `/contato.php` para disparar os leads sem reload da página, além do tratamento de sucessos e erros.
+
+3. Preparação de Infraestrutura e SEO
+- Criou `public/sitemap.xml`: Configurado com todas as rotas ativas do React Router DOM, permitindo boa indexação de crawlers.
+- Criou `public/robots.txt`: Arquivo com permissão total (`Allow: /`), facilitando varredura integral da aplicação.
+- Criou `public/.htaccess`: Configuração contendo regras de redirecionamento para forçar acesso seguro via HTTPS e configurações massivas de cache estático (`mod_expires` e `mod_headers`) para recursos de imagem (webp, png, etc.), CSS e JavaScript.
+
+4. Espaços Reservados (Placeholders)
+- O placeholder para os conteúdos de navegação B2B e Markdown será injetado no componente `Catalogo.jsx`, na div interna (`styles.textBox`), como documentado no próprio código (`src/pages/Catalogo.jsx`) com a tag de comentário apropriada.
+
+Este documento encerra o registro de mudanças técnicas no repositório base.

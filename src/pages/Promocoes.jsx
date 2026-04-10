@@ -6,7 +6,7 @@ import promoImg from '../assets/images/promocao1410-2.jpg';
 
 const Promocoes = () => {
   return (
-    <Layout>
+    <Layout title="Promoções" description="Confira as promoções e ofertas especiais da RECOM Metal Duro.">
       <div className={styles.location}>
         <div className={styles.whereCenter}>
           Você está em: <Link to="/">Home</Link> &gt; Promoções

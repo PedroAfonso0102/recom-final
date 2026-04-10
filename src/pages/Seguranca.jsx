@@ -5,7 +5,7 @@ import styles from './Page.module.css';
 import ProductSidebar from '../components/ProductSidebar';
 
 const Seguranca = () => (
-  <Layout>
+  <Layout title="Segurança nas Ferramentas" description="Normas e recomendações de segurança para o uso de ferramentas de corte em metal duro.">
     <div className={styles.location}>
       <div className={styles.whereCenter}>
         Você está em: <Link to="/">Home</Link> &gt; Produtos &gt; Segurança nas Ferramentas
@@ -23,13 +23,18 @@ const Seguranca = () => (
         </p>
 
         <h3 className={styles.productTitle}>2. Características Básicas dos Metais das Ferramentas</h3>
-        <p className={styles.just}>
-          <strong>Termos de "Segurança das Ferramentas de Metal Duro"</strong><br/><br/>
-          <strong>Ferramentas de Metais Duros:</strong><br/>
-          Termo geral para ferramentas de metais como liga de metal duro, cermet, cerâmicas, CBN sinterizado, diamante sinterizado, etc.<br/><br/>
-          <strong>Liga de metal duro:</strong><br/>
-          Ferramentas com materiais que possuem WC (Carboneto de Tungstênio) como componente principal.
-        </p>
+
+        <h4 className={styles.productTitle}>Termos de "Segurança das Ferramentas de Metal Duro"</h4>
+        <div className={styles.just}>
+          <p>
+            <strong>Ferramentas de Metais Duros:</strong><br/>
+            Termo geral para ferramentas de metais como liga de metal duro, cermet, cerâmicas, CBN sinterizado, diamante sinterizado, etc.
+          </p>
+          <p>
+            <strong>Liga de metal duro:</strong><br/>
+            Ferramentas com materiais que possuem WC (Carboneto de Tungstênio) como componente principal.
+          </p>
+        </div>
 
         <h4 className={styles.productTitle}>Características Físicas</h4>
         <ul className={styles.just} style={{ listStyle: 'square', paddingLeft: '20px' }}>
@@ -51,10 +56,12 @@ const Seguranca = () => (
           </li>
         </ul>
 
-        <p className={styles.just}>
-          <strong>Componentes</strong><br/>
-          Metal duro, nitreto, carbonitreto, óxidos como W, Ti, Al, Si, Ta, B e metais como Co, Ni, Cr, Mo.
-        </p>
+        <div className={styles.just}>
+          <p>
+            <strong>Componentes:</strong><br/>
+            Metal duro, nitreto, carbonitreto, óxidos como W, Ti, Al, Si, Ta, B e metais como Co, Ni, Cr, Mo.
+          </p>
+        </div>
 
         <h3 className={styles.productTitle}>3. Sugestões de Manuseio de Ferramentas de Metal Duro</h3>
         <ul className={styles.just} style={{ listStyle: 'square', paddingLeft: '20px' }}>

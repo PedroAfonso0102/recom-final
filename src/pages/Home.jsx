@@ -80,7 +80,10 @@ const Home = () => {
   };
 
   return (
-    <Layout>
+    <Layout
+      title="Home"
+      description="RECOM Metal Duro. Distribuidor Mitsubishi Materials, 7Leaders e BT Fixo. Ferramentas para torneamento, fresamento e furação."
+    >
       {/* Breadcrumb */}
       <div className={styles.location}>
         <div className={styles.whereCenter}>

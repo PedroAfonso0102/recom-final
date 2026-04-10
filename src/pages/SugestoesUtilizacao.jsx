@@ -5,7 +5,7 @@ import styles from './Page.module.css';
 import ProductSidebar from '../components/ProductSidebar';
 
 const SugestoesUtilizacao = () => (
-  <Layout>
+  <Layout title="Sugestões de Utilização" description="Dicas e sugestões de utilização para as ferramentas de metal duro comercializadas pela RECOM.">
     <div className={styles.location}>
       <div className={styles.whereCenter}>
         Você está em: <Link to="/">Home</Link> &gt; Produtos &gt; Sugestões de Utilização
