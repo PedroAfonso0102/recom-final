@@ -6,7 +6,7 @@ import ContactForm from '../components/ContactForm';
 
 const Contato = () => {
   return (
-    <Layout>
+    <Layout title="Contato" description="Entre em contato com a RECOM Metal Duro. Solicite um orçamento técnico para ferramentas de corte e acessórios para usinagem.">
       <div className={styles.location}>
         <div className={styles.whereCenter}>
           Você está em: <Link to="/">Home</Link> &gt; Contato

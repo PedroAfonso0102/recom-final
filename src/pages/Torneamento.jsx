@@ -5,7 +5,7 @@ import styles from './Page.module.css';
 import ProductSidebar from '../components/ProductSidebar';
 
 const Torneamento = () => (
-  <Layout>
+  <Layout title="Torneamento" description="Ferramentas para torneamento: insertos, suportes e acessórios da Mitsubishi Materials.">
     <div className={styles.location}>
       <div className={styles.whereCenter}>
         Você está em: <Link to="/">Home</Link> &gt; Produtos &gt; Torneamento

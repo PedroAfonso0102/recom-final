@@ -5,7 +5,7 @@ import styles from './Page.module.css';
 import ProductSidebar from '../components/ProductSidebar';
 
 const Fresamento = () => (
-  <Layout>
+  <Layout title="Fresamento" description="Soluções em ferramentas para fresamento da Mitsubishi Materials e 7Leaders.">
     <div className={styles.location}>
       <div className={styles.whereCenter}>
         Você está em: <Link to="/">Home</Link> &gt; Produtos &gt; Fresamento

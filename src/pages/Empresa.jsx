@@ -6,7 +6,7 @@ import escritorioImg from '../assets/images/escritorio.jpg';
 
 const Empresa = () => {
   return (
-    <Layout>
+    <Layout title="Empresa" description="Conheça a RECOM Metal Duro. Fundada em 1996, somos especializados na comercialização de ferramentas de corte e acessórios para máquinas operatrizes.">
       <div className={styles.location}>
         <div className={styles.whereCenter}>
           Você está em: <Link to="/">Home</Link> &gt; A Empresa

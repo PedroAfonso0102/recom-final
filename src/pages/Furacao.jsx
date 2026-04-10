@@ -5,7 +5,7 @@ import styles from './Page.module.css';
 import ProductSidebar from '../components/ProductSidebar';
 
 const Furacao = () => (
-  <Layout>
+  <Layout title="Furação" description="Brocas inteiriças e intercambiáveis de metal duro da Mitsubishi Materials para operações de furação de alta performance.">
     <div className={styles.location}>
       <div className={styles.whereCenter}>
         Você está em: <Link to="/">Home</Link> &gt; Produtos &gt; Furação

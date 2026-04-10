@@ -5,7 +5,7 @@ import styles from './Page.module.css';
 import ProductSidebar from '../components/ProductSidebar';
 
 const Videos = () => (
-  <Layout>
+  <Layout title="Vídeos" description="Assista a vídeos demonstrativos e institucionais das ferramentas de corte Mitsubishi Materials, 7Leaders e BT Fixo.">
     <div className={styles.location}>
       <div className={styles.whereCenter}>
         Você está em: <Link to="/">Home</Link> &gt; Produtos &gt; Vídeos

@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import styles from './Page.module.css';
 
 const Catalogo = () => (
-  <Layout>
+  <Layout title="Catálogo" description="Acesse o catálogo da RECOM Metal Duro.">
     <div className={styles.location}>
       <div className={styles.whereCenter}>
         Você está em: <Link to="/">Home</Link> &gt; Catálogo
@@ -28,6 +28,7 @@ const Catalogo = () => (
         <p className={styles.just} style={{ textAlign: 'center', fontSize: '13px', color: '#bbb' }}>
           Esta seção está sendo preparada e estará disponível em breve.
         </p>
+        {/* Placeholder: Aqui será injetado o conteúdo B2B de navegação baseado nos arquivos .md extraídos */}
       </div>
       <div className={styles.clear}></div>
     </div>
